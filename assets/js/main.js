@@ -440,6 +440,7 @@
         <h1>${esc(p.titulo)}</h1>
         ${p.autores && p.autores.length ? `<p class="pub-authors">${esc(nombres(p.autores))}</p>` : ""}
         ${p.revision && p.revision.length ? `<p class="pub-revision">Edición y revisión: ${esc(nombres(p.revision))}</p>` : ""}
+        ${p.edicion && p.edicion.length ? `<p class="pub-revision">Edición: ${esc(nombres(p.edicion))}</p>` : ""}
         ${p.etiquetas && p.etiquetas.length ? `<div class="tags">${p.etiquetas.map(e => `<span class="tag">${esc(e)}</span>`).join("")}</div>` : ""}
       </div></div>
 
