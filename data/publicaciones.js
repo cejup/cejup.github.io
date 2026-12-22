@@ -40,6 +40,18 @@
 
 window.CEJUP_PUBLICACIONES = [
   {
+    id: "alcances-sobre-la-modificacion-de-la-legitima-defensa",
+    seccion: "reformas-del-mes",
+    linea: "derecho-penal",
+    titulo: "Alcances sobre la modificación de la legítima defensa",
+    autores: ["Adriana Naomi Vilchez Bances", "Ninel Ashley Cordero Salvatierra", "Cielo Jiomara Escobar Calderon"],
+    edicion: ["Santos Voltaire Pantigoso Mamani"],
+    fecha: "2026-12-22",
+    resumen: "Las autoras analizan el Decreto Legislativo N.º 1743, publicado el 8 de noviembre de 2026, que presume la necesidad racional del medio empleado por quien se defiende y exige al fiscal pronunciarse sobre la legítima defensa, con la posibilidad de archivar el caso antes de formalizar la investigación. Repasan la evolución de la figura desde la Ley N.º 27936 hasta la Ley N.º 32026, explican cómo la presunción traslada al Ministerio Público la carga de probar una reacción irracional, a la luz de casos como el de Gastón Mansilla y el operativo de Huancavelica, y la comparan con las presunciones de Argentina y Florida. Concluyen que la reforma sigue la tendencia a ampliar la protección del agredido, pero que también puede invocarse en hechos ajenos a su fin, por lo que su efectividad dependerá de cada caso.",
+    etiquetas: ["Legítima defensa", "Decreto Legislativo N.º 1743", "Causas de justificación", "Derecho comparado"],
+    pdf: "docs/alcances-sobre-la-modificacion-de-la-legitima-defensa.pdf"
+  },
+  {
     id: "delincuencia-juvenil-el-nuevo-intento-de-italia",
     seccion: "peru-mundo",
     linea: "politica-criminal",
